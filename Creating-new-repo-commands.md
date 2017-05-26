@@ -1,7 +1,7 @@
 When a new repo is create following are the commands specified on the page.
 
 
-## create a new repository on the command line
+## create a new repository on the command line
 git init
 git add README.md
 git commit -m "first commit"
